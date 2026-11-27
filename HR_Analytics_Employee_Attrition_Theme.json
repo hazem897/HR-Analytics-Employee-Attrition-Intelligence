@@ -1,0 +1,71 @@
+{
+  "name": "HR Analytics & Employee Attrition Intelligence - Red Professional",
+  "dataColors": [
+    "#E30613",
+    "#8E0919",
+    "#F0CFD1",
+    "#079C11",
+    "#E1C233",
+    "#B71C1C",
+    "#C62828",
+    "#D32F2F",
+    "#EF5350",
+    "#7F0000"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#E30613",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "fontFamily": "Arial",
+            "fontColor": "#2B2B2B"
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 10,
+            "fontFamily": "Arial",
+            "color": "#2B2B2B"
+          }
+        ],
+        "categoryAxis": [
+          {
+            "titleColor": "#2B2B2B",
+            "labelColor": "#2B2B2B",
+            "fontSize": 10
+          }
+        ],
+        "valueAxis": [
+          {
+            "titleColor": "#2B2B2B",
+            "labelColor": "#2B2B2B",
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#E30613" } },
+            "fontSize": 24,
+            "fontFamily": "Arial"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#2B2B2B" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}

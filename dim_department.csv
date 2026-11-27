@@ -1,0 +1,11 @@
+department_key,department_id,department_name,division
+1,IT,Information Technology,Information Technology
+2,Finance,Finance,Finance
+3,HR,Human Resources,Human Resources
+4,Sales,Sales,Sales
+5,Marketing,Marketing,Marketing
+6,Operations,Operations,Operations
+7,Customer Service,Customer Service,Customer Service
+8,Procurement,Procurement,Procurement
+9,R&D,Research & Development,Research & Development
+10,Legal,Legal,Legal

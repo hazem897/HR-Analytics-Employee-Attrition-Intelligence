@@ -1,0 +1,31 @@
+job_key,job_id,job_title,job_level,job_family,employment_type
+1,JOB001,Data Analyst,Mid,Analytics,Full-Time
+2,JOB002,Data Scientist,Senior,Analytics,Full-Time
+3,JOB003,BI Developer,Mid,Analytics,Full-Time
+4,JOB004,Software Engineer,Senior,IT,Full-Time
+5,JOB005,Database Administrator,Senior,IT,Full-Time
+6,JOB006,IT Support Specialist,Junior,IT,Full-Time
+7,JOB007,Cybersecurity Analyst,Mid,IT,Full-Time
+8,JOB008,Financial Analyst,Mid,Finance,Full-Time
+9,JOB009,Accountant,Junior,Finance,Full-Time
+10,JOB010,Finance Manager,Manager,Finance,Full-Time
+11,JOB011,HR Specialist,Junior,HR,Full-Time
+12,JOB012,HR Manager,Manager,HR,Full-Time
+13,JOB013,Recruiter,Mid,HR,Full-Time
+14,JOB014,Sales Representative,Junior,Sales,Full-Time
+15,JOB015,Sales Manager,Manager,Sales,Full-Time
+16,JOB016,Account Executive,Mid,Sales,Full-Time
+17,JOB017,Marketing Specialist,Mid,Marketing,Full-Time
+18,JOB018,Digital Marketing Manager,Manager,Marketing,Full-Time
+19,JOB019,Operations Analyst,Mid,Operations,Full-Time
+20,JOB020,Operations Manager,Manager,Operations,Full-Time
+21,JOB021,Customer Service Representative,Junior,Customer Service,Full-Time
+22,JOB022,Customer Service Manager,Manager,Customer Service,Full-Time
+23,JOB023,Procurement Specialist,Mid,Procurement,Full-Time
+24,JOB024,Supply Chain Analyst,Mid,Procurement,Full-Time
+25,JOB025,Research Scientist,Senior,R&D,Full-Time
+26,JOB026,Product Manager,Manager,R&D,Full-Time
+27,JOB027,Legal Advisor,Senior,Legal,Full-Time
+28,JOB028,Legal Assistant,Junior,Legal,Full-Time
+29,JOB029,BI Manager,Manager,Analytics,Full-Time
+30,JOB030,Data Engineer,Senior,IT,Full-Time

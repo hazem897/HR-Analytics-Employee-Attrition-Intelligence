@@ -1,0 +1,7 @@
+education_key,education_id,education_level,education_field
+1,EDU001,High School,General
+2,EDU002,Bachelor,Computer Science
+3,EDU003,Bachelor,Finance
+4,EDU004,Master,Data Science
+5,EDU005,Master,Business Administration
+6,EDU006,PhD,Computer Science

@@ -1,0 +1,25 @@
+location_key,location_id,country,region,city,office_type
+1,LOC001,Tunisia,Kebili,Kebili,Remote
+2,LOC002,Tunisia,Jendouba,Jendouba,Remote
+3,LOC003,Tunisia,Zaghouan,Zaghouan,Remote
+4,LOC004,Tunisia,Kasserine,Kasserine,Remote
+5,LOC005,Tunisia,Manouba,Manouba,Remote
+6,LOC006,Tunisia,Medenine,Medenine,Remote
+7,LOC007,Tunisia,Mahdia,Mahdia,Remote
+8,LOC008,Tunisia,Gafsa,Gafsa,Remote
+9,LOC009,Tunisia,Beja,Beja,Remote
+10,LOC010,Tunisia,Kairouan,Kairouan,Remote
+11,LOC011,Tunisia,Sousse,Sousse,Branch
+12,LOC012,Tunisia,Monastir,Monastir,Remote
+13,LOC013,Tunisia,Kef,Kef,Remote
+14,LOC014,Tunisia,Tunis,Tunis,HQ
+15,LOC015,Tunisia,Nabeul,Nabeul,Remote
+16,LOC016,Tunisia,Tozeur,Tozeur,Remote
+17,LOC017,Tunisia,Siliana,Siliana,Remote
+18,LOC018,Tunisia,Tataouine,Tataouine,Remote
+19,LOC019,Tunisia,Sidi Bouzid,Sidi Bouzid,Remote
+20,LOC020,Tunisia,Bizerte,Bizerte,Remote
+21,LOC021,Tunisia,Ben Arous,Ben Arous,Remote
+22,LOC022,Tunisia,Sfax,Sfax,Branch
+23,LOC023,Tunisia,Ariana,Ariana,Remote
+24,LOC024,Tunisia,Gabes,Gabes,Remote
